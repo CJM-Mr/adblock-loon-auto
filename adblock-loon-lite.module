@@ -1,5 +1,5 @@
 #!name=广告拦截（精简）
-#!desc=由 217heidai/adblockfilters 的 Loon 精简规则自动内联生成，共 6244 条域名，每 8 小时更新。
+#!desc=由 217heidai/adblockfilters 的 Loon 精简规则自动内联生成，共 6236 条域名，每 8 小时更新。
 #!author=217heidai
 #!homepage=https://github.com/217heidai/adblockfilters
 #!tag=去广告
@@ -435,7 +435,6 @@ DOMAIN-SUFFIX,9k.com,REJECT
 DOMAIN-SUFFIX,9v7sbm9zc.com,REJECT
 DOMAIN-SUFFIX,9wee.com,REJECT
 DOMAIN-SUFFIX,log.9wuli.com,REJECT
-DOMAIN-SUFFIX,a1l.vercel.app,REJECT
 DOMAIN-SUFFIX,a2pfs5k90i.com,REJECT
 DOMAIN-SUFFIX,a32a.com.cn,REJECT
 DOMAIN-SUFFIX,a3p4.net,REJECT
@@ -1806,13 +1805,10 @@ DOMAIN-SUFFIX,edgeone.app,REJECT
 DOMAIN-SUFFIX,balanced-red-emhnkdfj-dp7g2kvqxx8n.edgeone.dev,REJECT
 DOMAIN-SUFFIX,bth-inmotion-relay-dp0gttidu72m.edgeone.dev,REJECT
 DOMAIN-SUFFIX,fedexexpressworldwide-dppndrdvej54.edgeone.dev,REJECT
-DOMAIN-SUFFIX,firstverificattionsettingsi-dpxrca6view0.edgeone.dev,REJECT
 DOMAIN-SUFFIX,flyaairlogis-dp1f8pq5osbp.edgeone.dev,REJECT
-DOMAIN-SUFFIX,garage-intense-polar.edgeone.dev,REJECT
 DOMAIN-SUFFIX,interiaplzerostore.edgeone.dev,REJECT
 DOMAIN-SUFFIX,limitlessdubai-dp8oxsl60kva.edgeone.dev,REJECT
 DOMAIN-SUFFIX,logical-azure-prshdbmj.edgeone.dev,REJECT
-DOMAIN-SUFFIX,mailsemailveirifucationofrsettings-dpgk7yxwdg6m.edgeone.dev,REJECT
 DOMAIN-SUFFIX,moudhgsr-dp4lyapywtjw.edgeone.dev,REJECT
 DOMAIN-SUFFIX,omo231-dpec6u22tol4.edgeone.dev,REJECT
 DOMAIN-SUFFIX,outlookdformocummentorder-dpd1m72zp826.edgeone.dev,REJECT
@@ -1825,7 +1821,6 @@ DOMAIN-SUFFIX,tame-yellow-8ck2chxh.edgeone.dev,REJECT
 DOMAIN-SUFFIX,tisworldglobal-mercyglobals.edgeone.dev,REJECT
 DOMAIN-SUFFIX,turbo-guacamole-dpb52cl90u4w.edgeone.dev,REJECT
 DOMAIN-SUFFIX,very-silver-32kzr2mk.edgeone.dev,REJECT
-DOMAIN-SUFFIX,windowsdfendeemailvautoinfordata-dp2giq731oep.edgeone.dev,REJECT
 DOMAIN-SUFFIX,ediuschina.com,REJECT
 DOMAIN-SUFFIX,shy-breeze-a12b.edmundzola923udg3.workers.dev,REJECT
 DOMAIN-SUFFIX,ee99654712225.com,REJECT
@@ -1958,7 +1953,6 @@ DOMAIN-SUFFIX,api.firwinds.site,REJECT
 DOMAIN-SUFFIX,fiwyjar.cn,REJECT
 DOMAIN-SUFFIX,fjsytjs.cn,REJECT
 DOMAIN-SUFFIX,fjtroip.cn,REJECT
-DOMAIN-SUFFIX,fkpbtjiq.shop,REJECT
 DOMAIN-SUFFIX,datareport.fkw.com,REJECT
 DOMAIN-SUFFIX,flash.cn,REJECT
 DOMAIN-SUFFIX,flsfzr.cn,REJECT
@@ -4961,12 +4955,10 @@ DOMAIN-SUFFIX,truly2-est68.cfd,REJECT
 DOMAIN-SUFFIX,truly3-dolores2.cfd,REJECT
 DOMAIN-SUFFIX,truly3-tempore86.cfd,REJECT
 DOMAIN-SUFFIX,truly4-enim72.cfd,REJECT
-DOMAIN-SUFFIX,truly4-perferendis49.cfd,REJECT
 DOMAIN-SUFFIX,truly4-sit45.cfd,REJECT
 DOMAIN-SUFFIX,truly4-totam99.cfd,REJECT
 DOMAIN-SUFFIX,truly5-nulla49.cfd,REJECT
 DOMAIN-SUFFIX,truly5-voluptates46.cfd,REJECT
-DOMAIN-SUFFIX,truly6-sed84.cfd,REJECT
 DOMAIN-SUFFIX,truly7-rerum96.cfd,REJECT
 DOMAIN-SUFFIX,truly8-alias34.cfd,REJECT
 DOMAIN-SUFFIX,truly8-et66.cfd,REJECT
