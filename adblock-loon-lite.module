@@ -1,5 +1,5 @@
 #!name=广告拦截（精简）
-#!desc=由 217heidai/adblockfilters 的 Loon 精简规则自动内联生成，共 6252 条域名，每 8 小时更新。
+#!desc=由 217heidai/adblockfilters 的 Loon 精简规则自动内联生成，共 6248 条域名，每 8 小时更新。
 #!author=217heidai
 #!homepage=https://github.com/217heidai/adblockfilters
 #!tag=去广告
@@ -207,6 +207,7 @@ DOMAIN-SUFFIX,stat.m.360.cn,REJECT
 DOMAIN-SUFFIX,stat.sd.360.cn,REJECT
 DOMAIN-SUFFIX,tf.360.cn,REJECT
 DOMAIN-SUFFIX,tr.p.360.cn,REJECT
+DOMAIN-SUFFIX,u.360.cn,REJECT
 DOMAIN-SUFFIX,u.api.look.360.cn,REJECT
 DOMAIN-SUFFIX,vconf.f.360.cn,REJECT
 DOMAIN-SUFFIX,wan.360.cn,REJECT
@@ -245,6 +246,7 @@ DOMAIN-SUFFIX,abody.39.net,REJECT
 DOMAIN-SUFFIX,d-test.39.net,REJECT
 DOMAIN-SUFFIX,thetestpage.39.net,REJECT
 DOMAIN-SUFFIX,3975.com,REJECT
+DOMAIN-SUFFIX,app.3987.com,REJECT
 DOMAIN-SUFFIX,classic.39health.com,REJECT
 DOMAIN-SUFFIX,fc.3dmgame.com,REJECT
 DOMAIN-SUFFIX,ga1.3dmgame.com,REJECT
@@ -1514,7 +1516,6 @@ DOMAIN-SUFFIX,events-dra.op.dbankcloud.cn,REJECT
 DOMAIN-SUFFIX,events-drcn.op.dbankcloud.cn,REJECT
 DOMAIN-SUFFIX,grs.dbankcloud.cn,REJECT
 DOMAIN-SUFFIX,grs-iot.platform.dbankcloud.cn,REJECT
-DOMAIN-SUFFIX,grs-pub.platform.dbankcloud.cn,REJECT
 DOMAIN-SUFFIX,httpdns-browser.platform.dbankcloud.cn,REJECT
 DOMAIN-SUFFIX,httpdns.platform.dbankcloud.cn,REJECT
 DOMAIN-SUFFIX,hwpub-s01-drcn.cloud.dbankcloud.cn,REJECT
@@ -1564,7 +1565,6 @@ DOMAIN-SUFFIX,connect-drru.hispace.dbankcloud.ru,REJECT
 DOMAIN-SUFFIX,dnkeeper-drru.platform.dbankcloud.ru,REJECT
 DOMAIN-SUFFIX,events-drru.op.dbankcloud.ru,REJECT
 DOMAIN-SUFFIX,grs-iot.platform.dbankcloud.ru,REJECT
-DOMAIN-SUFFIX,grs-pub.platform.dbankcloud.ru,REJECT
 DOMAIN-SUFFIX,0001-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn,REJECT
 DOMAIN-SUFFIX,0002-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn,REJECT
 DOMAIN-SUFFIX,adx-dra-op-dbankcloud-com-dra.appacc.dbankedge.cn,REJECT
@@ -1997,6 +1997,7 @@ DOMAIN-SUFFIX,mon11-misc-lf.fqnovel.com,REJECT
 DOMAIN-SUFFIX,mon11-misc-lq.fqnovel.com,REJECT
 DOMAIN-SUFFIX,mon3-misc.fqnovel.com,REJECT
 DOMAIN-SUFFIX,mon3-misc-lf.fqnovel.com,REJECT
+DOMAIN-SUFFIX,rtlog3-applog.fqnovel.com,REJECT
 DOMAIN-SUFFIX,rtlog3-applog-hl.fqnovel.com,REJECT
 DOMAIN-SUFFIX,rtlog3-applog-lf.fqnovel.com,REJECT
 DOMAIN-SUFFIX,rtlog3-applog-lq.fqnovel.com,REJECT
@@ -2153,7 +2154,6 @@ DOMAIN-SUFFIX,channel-analysis-js.gmw.cn,REJECT
 DOMAIN-SUFFIX,gndrzx.cn,REJECT
 DOMAIN-SUFFIX,i1.go2yd.com,REJECT
 DOMAIN-SUFFIX,si1.go2yd.com,REJECT
-DOMAIN-SUFFIX,gocye.com,REJECT
 DOMAIN-SUFFIX,godloveme.cn,REJECT
 DOMAIN-SUFFIX,goforandroid.com,REJECT
 DOMAIN-SUFFIX,gojunkclean.cn,REJECT
@@ -2850,6 +2850,7 @@ DOMAIN-SUFFIX,ahm.jiankang123.net,REJECT
 DOMAIN-SUFFIX,jiankongbao.com,REJECT
 DOMAIN-SUFFIX,tr.jianshu.com,REJECT
 DOMAIN-SUFFIX,udiab1.jianshu.com,REJECT
+DOMAIN-SUFFIX,jianyihang.com,REJECT
 DOMAIN-SUFFIX,jiaopei.com,REJECT
 DOMAIN-SUFFIX,v3.jiathis.com,REJECT
 DOMAIN-SUFFIX,jieanguoji.com,REJECT
@@ -2910,6 +2911,7 @@ DOMAIN-SUFFIX,css.juqingba.cn,REJECT
 DOMAIN-SUFFIX,wuliao.juqingba.cn,REJECT
 DOMAIN-SUFFIX,jusha.com,REJECT
 DOMAIN-SUFFIX,1.jushtong.com,REJECT
+DOMAIN-SUFFIX,watchmovies.just4umedia.com,REJECT
 DOMAIN-SUFFIX,juzi.cn,REJECT
 DOMAIN-SUFFIX,jwddpvu.cn,REJECT
 DOMAIN-SUFFIX,jxdown.com,REJECT
@@ -3396,17 +3398,13 @@ DOMAIN-SUFFIX,api.jr.mi.com,REJECT
 DOMAIN-SUFFIX,at.tv.global.mi.com,REJECT
 DOMAIN-SUFFIX,au.tv.global.mi.com,REJECT
 DOMAIN-SUFFIX,be.tv.global.mi.com,REJECT
-DOMAIN-SUFFIX,br.tv.global.mi.com,REJECT
 DOMAIN-SUFFIX,by.tv.global.mi.com,REJECT
 DOMAIN-SUFFIX,ca.tv.global.mi.com,REJECT
 DOMAIN-SUFFIX,ch.tv.global.mi.com,REJECT
 DOMAIN-SUFFIX,cl.tv.global.mi.com,REJECT
-DOMAIN-SUFFIX,cr.tv.global.mi.com,REJECT
 DOMAIN-SUFFIX,d.g.mi.com,REJECT
-DOMAIN-SUFFIX,de.tv.global.mi.com,REJECT
 DOMAIN-SUFFIX,e.mi.com,REJECT
 DOMAIN-SUFFIX,eg.tv.global.mi.com,REJECT
-DOMAIN-SUFFIX,es.tv.global.mi.com,REJECT
 DOMAIN-SUFFIX,fr.tv.global.mi.com,REJECT
 DOMAIN-SUFFIX,gb.tv.global.mi.com,REJECT
 DOMAIN-SUFFIX,gr.tv.global.mi.com,REJECT
@@ -3423,13 +3421,11 @@ DOMAIN-SUFFIX,migc.g.mi.com,REJECT
 DOMAIN-SUFFIX,mivideo.g.mi.com,REJECT
 DOMAIN-SUFFIX,mm.tv.global.mi.com,REJECT
 DOMAIN-SUFFIX,mx.tv.global.mi.com,REJECT
-DOMAIN-SUFFIX,my.tv.global.mi.com,REJECT
 DOMAIN-SUFFIX,nl.tv.global.mi.com,REJECT
 DOMAIN-SUFFIX,pandora.mi.com,REJECT
 DOMAIN-SUFFIX,pl.tv.global.mi.com,REJECT
 DOMAIN-SUFFIX,pt.tv.global.mi.com,REJECT
 DOMAIN-SUFFIX,ru.tv.global.mi.com,REJECT
-DOMAIN-SUFFIX,se.tv.global.mi.com,REJECT
 DOMAIN-SUFFIX,sentry.d.mi.com,REJECT
 DOMAIN-SUFFIX,stat.youpin.mi.com,REJECT
 DOMAIN-SUFFIX,th.tv.global.mi.com,REJECT
@@ -3762,6 +3758,7 @@ DOMAIN-SUFFIX,apaff.oneplus.com,REJECT
 DOMAIN-SUFFIX,open.oneplus.net,REJECT
 DOMAIN-SUFFIX,onezapp.com,REJECT
 DOMAIN-SUFFIX,online.sh.cn,REJECT
+DOMAIN-SUFFIX,onlinedown.net,REJECT
 DOMAIN-SUFFIX,onzj79fce.com,REJECT
 DOMAIN-SUFFIX,ooniu.com,REJECT
 DOMAIN-SUFFIX,analytics.ooofoo.com,REJECT
@@ -3873,6 +3870,7 @@ DOMAIN-SUFFIX,open.play.cn,REJECT
 DOMAIN-SUFFIX,bdx.playnext.cn,REJECT
 DOMAIN-SUFFIX,pmensrl.cn,REJECT
 DOMAIN-SUFFIX,pmvlwjy.cn,REJECT
+DOMAIN-SUFFIX,po1c0tw4b2.com,REJECT
 DOMAIN-SUFFIX,dluat.pokerbros.net,REJECT
 DOMAIN-SUFFIX,i.pokerbros.net,REJECT
 DOMAIN-SUFFIX,polyfill-js.cn,REJECT
@@ -4186,7 +4184,6 @@ DOMAIN-SUFFIX,ysdk.qq.com,REJECT
 DOMAIN-SUFFIX,yun-hl.3g.qq.com,REJECT
 DOMAIN-SUFFIX,dns.weixin.qq.com.cn,REJECT
 DOMAIN-SUFFIX,wxaintpcos.wxqcloud.qq.com.cn,REJECT
-DOMAIN-SUFFIX,qq2tdd0xx.com,REJECT
 DOMAIN-SUFFIX,sdk-ab-config.qquanquan.com,REJECT
 DOMAIN-SUFFIX,tracelog-debug.qquanquan.com,REJECT
 DOMAIN-SUFFIX,f.qstatic.com,REJECT
@@ -4362,6 +4359,7 @@ DOMAIN-SUFFIX,hub5emu.sandai.net,REJECT
 DOMAIN-SUFFIX,hub5pn.wap.sandai.net,REJECT
 DOMAIN-SUFFIX,hub5pnc.sandai.net,REJECT
 DOMAIN-SUFFIX,hub5u.sandai.net,REJECT
+DOMAIN-SUFFIX,hubstat.sandai.net,REJECT
 DOMAIN-SUFFIX,idx.m.hub.sandai.net,REJECT
 DOMAIN-SUFFIX,mcfg.sandai.net,REJECT
 DOMAIN-SUFFIX,sandboxle.com.cn,REJECT
@@ -4974,6 +4972,7 @@ DOMAIN-SUFFIX,truly4-totam99.cfd,REJECT
 DOMAIN-SUFFIX,truly5-nulla49.cfd,REJECT
 DOMAIN-SUFFIX,truly5-voluptates46.cfd,REJECT
 DOMAIN-SUFFIX,truly6-sequi12.cfd,REJECT
+DOMAIN-SUFFIX,truly7-perferendis75.cfd,REJECT
 DOMAIN-SUFFIX,truly7-rerum96.cfd,REJECT
 DOMAIN-SUFFIX,truly8-alias34.cfd,REJECT
 DOMAIN-SUFFIX,truly8-aut75.cfd,REJECT
@@ -5452,7 +5451,6 @@ DOMAIN-SUFFIX,mlog.wangsu.com,REJECT
 DOMAIN-SUFFIX,analytics.wangzhanmao.com,REJECT
 DOMAIN-SUFFIX,analytics.wanmei.com,REJECT
 DOMAIN-SUFFIX,analytics-gw.games.wanmei.com,REJECT
-DOMAIN-SUFFIX,clientlog.wanmei.com,REJECT
 DOMAIN-SUFFIX,dlog.wanmei.com,REJECT
 DOMAIN-SUFFIX,log1.wanmei.com,REJECT
 DOMAIN-SUFFIX,log2.wanmei.com,REJECT
@@ -5511,7 +5509,6 @@ DOMAIN-SUFFIX,mtrace.wetvinfo.com,REJECT
 DOMAIN-SUFFIX,w.whydqy.cn,REJECT
 DOMAIN-SUFFIX,intl-sdklog.whyrtc.com,REJECT
 DOMAIN-SUFFIX,log.wifi.com,REJECT
-DOMAIN-SUFFIX,a.wifi33.com,REJECT
 DOMAIN-SUFFIX,stats.wiirhan.top,REJECT
 DOMAIN-SUFFIX,sentry.willand.com,REJECT
 DOMAIN-SUFFIX,winads.cn,REJECT
@@ -6063,7 +6060,6 @@ DOMAIN-SUFFIX,v2-ad.video.yximgs.com,REJECT
 DOMAIN-SUFFIX,v3-ad.video.yximgs.com,REJECT
 DOMAIN-SUFFIX,ws-p2p-v2.pull.yximgs.com,REJECT
 DOMAIN-SUFFIX,ws-p2p.pull.yximgs.com,REJECT
-DOMAIN-SUFFIX,yxwg21lyyn.com,REJECT
 DOMAIN-SUFFIX,1.yxzw.com.cn,REJECT
 DOMAIN-SUFFIX,cloud-log.yy.com,REJECT
 DOMAIN-SUFFIX,gt.yy.com,REJECT
