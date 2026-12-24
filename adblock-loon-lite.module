@@ -1,5 +1,5 @@
 #!name=广告拦截（精简）
-#!desc=由 217heidai/adblockfilters 的 Loon 精简规则自动内联生成，共 6228 条域名，每 8 小时更新。
+#!desc=由 217heidai/adblockfilters 的 Loon 精简规则自动内联生成，共 6223 条域名，每 8 小时更新。
 #!author=217heidai
 #!homepage=https://github.com/217heidai/adblockfilters
 #!tag=去广告
@@ -3768,11 +3768,6 @@ DOMAIN-SUFFIX,orcaslicer.cn,REJECT
 DOMAIN-SUFFIX,visit.oschina.net,REJECT
 DOMAIN-SUFFIX,oshoplive.com,REJECT
 DOMAIN-SUFFIX,ad.otomedream.com,REJECT
-DOMAIN-SUFFIX,cp.oupeng.com,REJECT
-DOMAIN-SUFFIX,max-files.oupeng.com,REJECT
-DOMAIN-SUFFIX,oumax.oupeng.com,REJECT
-DOMAIN-SUFFIX,startup.oupeng.com,REJECT
-DOMAIN-SUFFIX,turbo2sdk-push.oupeng.com,REJECT
 DOMAIN-SUFFIX,ad.ourgame.com,REJECT
 DOMAIN-SUFFIX,ourl.cn,REJECT
 DOMAIN-SUFFIX,ad.ourplay.com.cn,REJECT
