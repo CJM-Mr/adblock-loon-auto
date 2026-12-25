@@ -1,5 +1,5 @@
 #!name=广告拦截（精简）
-#!desc=由 217heidai/adblockfilters 的 Loon 精简规则自动内联生成，共 6252 条域名，每 8 小时更新。
+#!desc=由 217heidai/adblockfilters 的 Loon 精简规则自动内联生成，共 6251 条域名，每 8 小时更新。
 #!author=217heidai
 #!homepage=https://github.com/217heidai/adblockfilters
 #!tag=去广告
@@ -2298,7 +2298,6 @@ DOMAIN-SUFFIX,heima8.com,REJECT
 DOMAIN-SUFFIX,fingerprint-upload.hellobike.com,REJECT
 DOMAIN-SUFFIX,getsentry-api.hellotalk8.com,REJECT
 DOMAIN-SUFFIX,wwce.hellowortnm.cn,REJECT
-DOMAIN-SUFFIX,sober.hely.tech,REJECT
 DOMAIN-SUFFIX,itv.hexun.com,REJECT
 DOMAIN-SUFFIX,utrack.hexun.com,REJECT
 DOMAIN-SUFFIX,appconf.heytapdownload.com,REJECT
