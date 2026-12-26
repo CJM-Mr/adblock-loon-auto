@@ -1,5 +1,5 @@
 #!name=广告拦截（精简）
-#!desc=由 217heidai/adblockfilters 的 Loon 精简规则自动内联生成，共 6251 条域名，每 8 小时更新。
+#!desc=由 217heidai/adblockfilters 的 Loon 精简规则自动内联生成，共 6247 条域名，每 8 小时更新。
 #!author=217heidai
 #!homepage=https://github.com/217heidai/adblockfilters
 #!tag=去广告
@@ -1490,8 +1490,8 @@ DOMAIN-SUFFIX,t.dangdang.com,REJECT
 DOMAIN-SUFFIX,dao-as.top,REJECT
 DOMAIN-SUFFIX,daoyoudao.com,REJECT
 DOMAIN-SUFFIX,daraz.com,REJECT
-DOMAIN-SUFFIX,net.daraz.lk,REJECT
-DOMAIN-SUFFIX,net.daraz.pk,REJECT
+DOMAIN-SUFFIX,marketing.net.daraz.lk,REJECT
+DOMAIN-SUFFIX,marketing.net.daraz.pk,REJECT
 DOMAIN-SUFFIX,darm.cn,REJECT
 DOMAIN-SUFFIX,sgtm.darryring.com,REJECT
 DOMAIN-SUFFIX,console.data4.net,REJECT
@@ -4892,7 +4892,6 @@ DOMAIN-SUFFIX,tjnwfjy.cn,REJECT
 DOMAIN-SUFFIX,tjsptech.com,REJECT
 DOMAIN-SUFFIX,tkll12131nb.com,REJECT
 DOMAIN-SUFFIX,ads-vp5-xhscdn.tliveapp.com,REJECT
-DOMAIN-SUFFIX,livetech.shopee.com.br.tlivecdn.com,REJECT
 DOMAIN-SUFFIX,tlsgq.cn,REJECT
 DOMAIN-SUFFIX,err.tmall.com,REJECT
 DOMAIN-SUFFIX,site-p2p-ads.tngdigital.com.my,REJECT
@@ -5006,9 +5005,6 @@ DOMAIN-SUFFIX,tvabqt.cn,REJECT
 DOMAIN-SUFFIX,tvdpebx.cn,REJECT
 DOMAIN-SUFFIX,md.tvzhe.com,REJECT
 DOMAIN-SUFFIX,twzui6.com,REJECT
-DOMAIN-SUFFIX,livetech.shopee.co.id.txlivecdn.com,REJECT
-DOMAIN-SUFFIX,livetech.shopee.com.br.txlivecdn.com,REJECT
-DOMAIN-SUFFIX,livetech.shopee.vn.txlivecdn.com,REJECT
 DOMAIN-SUFFIX,txscn.cn,REJECT
 DOMAIN-SUFFIX,m.txtxr.com,REJECT
 DOMAIN-SUFFIX,ty.cn,REJECT
