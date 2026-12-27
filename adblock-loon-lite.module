@@ -1,5 +1,5 @@
 #!name=广告拦截（精简）
-#!desc=由 217heidai/adblockfilters 的 Loon 精简规则自动内联生成，共 6253 条域名，每 8 小时更新。
+#!desc=由 217heidai/adblockfilters 的 Loon 精简规则自动内联生成，共 6232 条域名，每 8 小时更新。
 #!author=217heidai
 #!homepage=https://github.com/217heidai/adblockfilters
 #!tag=去广告
@@ -802,7 +802,6 @@ DOMAIN-SUFFIX,atessera.buzz,REJECT
 DOMAIN-SUFFIX,aiseet.aa.atianqi.com,REJECT
 DOMAIN-SUFFIX,atpanel.com,REJECT
 DOMAIN-SUFFIX,attribuly.com,REJECT
-DOMAIN-SUFFIX,auroramerchs.shop,REJECT
 DOMAIN-SUFFIX,somni.aussiespecialist.cn,REJECT
 DOMAIN-SUFFIX,omni.australia.cn,REJECT
 DOMAIN-SUFFIX,somni.australia.cn,REJECT
@@ -1366,7 +1365,6 @@ DOMAIN-SUFFIX,cnzz.com,REJECT
 DOMAIN-SUFFIX,codenow.cn,REJECT
 DOMAIN-SUFFIX,1.codesdq.com,REJECT
 DOMAIN-SUFFIX,reportwest-midas.codmwest.com,REJECT
-DOMAIN-SUFFIX,coletelor-fancorier.my,REJECT
 DOMAIN-SUFFIX,guif.coloros.com,REJECT
 DOMAIN-SUFFIX,guif-eu.coloros.com,REJECT
 DOMAIN-SUFFIX,icota-eu.coloros.com,REJECT
@@ -1605,7 +1603,6 @@ DOMAIN-SUFFIX,xcx.dcad01.com,REJECT
 DOMAIN-SUFFIX,ddapp.cn,REJECT
 DOMAIN-SUFFIX,trackercollect.ddxq.mobi,REJECT
 DOMAIN-SUFFIX,trackerfeed.ddxq.mobi,REJECT
-DOMAIN-SUFFIX,dealmart-eu.shop,REJECT
 DOMAIN-SUFFIX,analytics.dealmoon.com,REJECT
 DOMAIN-SUFFIX,dsh-otel-collector.deepseeksvc.com,REJECT
 DOMAIN-SUFFIX,ads.deepzero.com,REJECT
@@ -1813,27 +1810,19 @@ DOMAIN-SUFFIX,echarts.cn,REJECT
 DOMAIN-SUFFIX,eclicktech.com.cn,REJECT
 DOMAIN-SUFFIX,edgeone.app,REJECT
 DOMAIN-SUFFIX,balanced-red-emhnkdfj-dp7g2kvqxx8n.edgeone.dev,REJECT
-DOMAIN-SUFFIX,bth-inmotion-relay-dp0gttidu72m.edgeone.dev,REJECT
-DOMAIN-SUFFIX,fedexexpressworldwide-dppndrdvej54.edgeone.dev,REJECT
 DOMAIN-SUFFIX,flyaairlogis-dp1f8pq5osbp.edgeone.dev,REJECT
 DOMAIN-SUFFIX,interiaplzerostore.edgeone.dev,REJECT
 DOMAIN-SUFFIX,jge342-dp9vrjz24m7e.edgeone.dev,REJECT
 DOMAIN-SUFFIX,limitlessdubai-dp8oxsl60kva.edgeone.dev,REJECT
-DOMAIN-SUFFIX,logical-azure-prshdbmj.edgeone.dev,REJECT
 DOMAIN-SUFFIX,moudhgsr-dp4lyapywtjw.edgeone.dev,REJECT
 DOMAIN-SUFFIX,omo231-dpec6u22tol4.edgeone.dev,REJECT
-DOMAIN-SUFFIX,outlookdformocummentorder-dpd1m72zp826.edgeone.dev,REJECT
 DOMAIN-SUFFIX,portalportalportalportalportal.edgeone.dev,REJECT
 DOMAIN-SUFFIX,profitable-pink-0y9btnew-dpk6vqe6eheo.edgeone.dev,REJECT
-DOMAIN-SUFFIX,rdghjhktgn-dprbztzfr2ic.edgeone.dev,REJECT
 DOMAIN-SUFFIX,suldan-dpgdx8ln8j5x.edgeone.dev,REJECT
 DOMAIN-SUFFIX,sympathetic-harlequin-vakttgsh.edgeone.dev,REJECT
 DOMAIN-SUFFIX,tame-yellow-8ck2chxh.edgeone.dev,REJECT
 DOMAIN-SUFFIX,tisworldglobal-mercyglobals.edgeone.dev,REJECT
-DOMAIN-SUFFIX,turbo-guacamole-dpb52cl90u4w.edgeone.dev,REJECT
-DOMAIN-SUFFIX,very-silver-32kzr2mk.edgeone.dev,REJECT
 DOMAIN-SUFFIX,ediuschina.com,REJECT
-DOMAIN-SUFFIX,shy-breeze-a12b.edmundzola923udg3.workers.dev,REJECT
 DOMAIN-SUFFIX,ee99654712225.com,REJECT
 DOMAIN-SUFFIX,ee99678923512.com,REJECT
 DOMAIN-SUFFIX,metrics.ef.com.cn,REJECT
@@ -3686,7 +3675,6 @@ DOMAIN-SUFFIX,sigma-agentlog-mumusdk.proxima.nie.netease.com,REJECT
 DOMAIN-SUFFIX,vmonitor.ws.netease.com,REJECT
 DOMAIN-SUFFIX,networkbench.com,REJECT
 DOMAIN-SUFFIX,t.home.news.cn,REJECT
-DOMAIN-SUFFIX,191126-luna-rentisto.newsingermany.com,REJECT
 DOMAIN-SUFFIX,al.newxue.com,REJECT
 DOMAIN-SUFFIX,livechat.nextop.com,REJECT
 DOMAIN-SUFFIX,ng2y405w3y.com,REJECT
@@ -4914,7 +4902,6 @@ DOMAIN-SUFFIX,adsup.togothermany.cn,REJECT
 DOMAIN-SUFFIX,track.tom.com,REJECT
 DOMAIN-SUFFIX,track.tomwx.net,REJECT
 DOMAIN-SUFFIX,tongdun.net,REJECT
-DOMAIN-SUFFIX,toolsonline-eu.shop,REJECT
 DOMAIN-SUFFIX,ato.tooopen.com,REJECT
 DOMAIN-SUFFIX,toponad.com,REJECT
 DOMAIN-SUFFIX,toppdf.co,REJECT
@@ -4957,32 +4944,24 @@ DOMAIN-SUFFIX,transplantation.org.cn,REJECT
 DOMAIN-SUFFIX,analysis.tratao.com,REJECT
 DOMAIN-SUFFIX,ubt-sin.tripcdn.com,REJECT
 DOMAIN-SUFFIX,ta.trs.cn,REJECT
-DOMAIN-SUFFIX,truly0-nisi31.cfd,REJECT
 DOMAIN-SUFFIX,truly0-sit7.cfd,REJECT
-DOMAIN-SUFFIX,truly1-aut11.cfd,REJECT
 DOMAIN-SUFFIX,truly1-excepturi91.cfd,REJECT
 DOMAIN-SUFFIX,truly1-quam7.cfd,REJECT
 DOMAIN-SUFFIX,truly2-est68.cfd,REJECT
-DOMAIN-SUFFIX,truly3-dolores2.cfd,REJECT
 DOMAIN-SUFFIX,truly3-enim14.cfd,REJECT
 DOMAIN-SUFFIX,truly3-tempore86.cfd,REJECT
 DOMAIN-SUFFIX,truly4-aut93.cfd,REJECT
 DOMAIN-SUFFIX,truly4-enim72.cfd,REJECT
 DOMAIN-SUFFIX,truly4-modi90.cfd,REJECT
-DOMAIN-SUFFIX,truly4-sit45.cfd,REJECT
-DOMAIN-SUFFIX,truly4-totam99.cfd,REJECT
 DOMAIN-SUFFIX,truly5-nulla49.cfd,REJECT
 DOMAIN-SUFFIX,truly5-praesentium82.cfd,REJECT
 DOMAIN-SUFFIX,truly5-voluptates46.cfd,REJECT
 DOMAIN-SUFFIX,truly6-sequi12.cfd,REJECT
 DOMAIN-SUFFIX,truly7-perferendis75.cfd,REJECT
-DOMAIN-SUFFIX,truly7-rerum96.cfd,REJECT
 DOMAIN-SUFFIX,truly8-ad24.cfd,REJECT
-DOMAIN-SUFFIX,truly8-alias34.cfd,REJECT
 DOMAIN-SUFFIX,truly8-aut75.cfd,REJECT
 DOMAIN-SUFFIX,truly8-et66.cfd,REJECT
 DOMAIN-SUFFIX,truly8-illum97.cfd,REJECT
-DOMAIN-SUFFIX,truly9-blanditiis50.cfd,REJECT
 DOMAIN-SUFFIX,truly9-est42.cfd,REJECT
 DOMAIN-SUFFIX,truly9-id80.cfd,REJECT
 DOMAIN-SUFFIX,truly9-sit18.cfd,REJECT
