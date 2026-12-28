@@ -1,5 +1,5 @@
 #!name=广告拦截（精简）
-#!desc=由 217heidai/adblockfilters 的 Loon 精简规则自动内联生成，共 6239 条域名，每 8 小时更新。
+#!desc=由 217heidai/adblockfilters 的 Loon 精简规则自动内联生成，共 6238 条域名，每 8 小时更新。
 #!author=217heidai
 #!homepage=https://github.com/217heidai/adblockfilters
 #!tag=去广告
@@ -4366,7 +4366,6 @@ DOMAIN-SUFFIX,dm.sanwen.net,REJECT
 DOMAIN-SUFFIX,saxysec.com,REJECT
 DOMAIN-SUFFIX,sbird.xyz,REJECT
 DOMAIN-SUFFIX,mobile.sccom.cn,REJECT
-DOMAIN-SUFFIX,smetrics.schindler.cn,REJECT
 DOMAIN-SUFFIX,scjpqut.cn,REJECT
 DOMAIN-SUFFIX,sckexing.cn,REJECT
 DOMAIN-SUFFIX,statscollector.sd-rtn.com,REJECT
