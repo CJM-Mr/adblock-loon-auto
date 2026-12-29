@@ -1,5 +1,5 @@
 #!name=广告拦截（精简）
-#!desc=由 217heidai/adblockfilters 的 Loon 精简规则自动内联生成，共 6255 条域名，每 8 小时更新。
+#!desc=由 217heidai/adblockfilters 的 Loon 精简规则自动内联生成，共 6251 条域名，每 8 小时更新。
 #!author=217heidai
 #!homepage=https://github.com/217heidai/adblockfilters
 #!tag=去广告
@@ -1644,7 +1644,6 @@ DOMAIN-SUFFIX,sentry.dhgate.com,REJECT
 DOMAIN-SUFFIX,sgtm.dhgate.com,REJECT
 DOMAIN-SUFFIX,dhgdp.cn,REJECT
 DOMAIN-SUFFIX,dhilrstoaw.cc,REJECT
-DOMAIN-SUFFIX,dhl-pl.xyz,REJECT
 DOMAIN-SUFFIX,dhlecers.cc,REJECT
 DOMAIN-SUFFIX,dhlepicers.cc,REJECT
 DOMAIN-SUFFIX,dhlepscers.cc,REJECT
@@ -1827,15 +1826,12 @@ DOMAIN-SUFFIX,edgeone.app,REJECT
 DOMAIN-SUFFIX,balanced-red-emhnkdfj-dp7g2kvqxx8n.edgeone.dev,REJECT
 DOMAIN-SUFFIX,flyaairlogis-dp1f8pq5osbp.edgeone.dev,REJECT
 DOMAIN-SUFFIX,index-lic-dp0yrbvzncv7.edgeone.dev,REJECT
-DOMAIN-SUFFIX,interiaplzerostore.edgeone.dev,REJECT
 DOMAIN-SUFFIX,jge342-dp9vrjz24m7e.edgeone.dev,REJECT
 DOMAIN-SUFFIX,limitlessdubai-dp8oxsl60kva.edgeone.dev,REJECT
 DOMAIN-SUFFIX,moudhgsr-dp4lyapywtjw.edgeone.dev,REJECT
 DOMAIN-SUFFIX,omo231-dpec6u22tol4.edgeone.dev,REJECT
 DOMAIN-SUFFIX,portalportalportalportalportal.edgeone.dev,REJECT
 DOMAIN-SUFFIX,profitable-pink-0y9btnew-dpk6vqe6eheo.edgeone.dev,REJECT
-DOMAIN-SUFFIX,suldan-dpgdx8ln8j5x.edgeone.dev,REJECT
-DOMAIN-SUFFIX,sympathetic-harlequin-vakttgsh.edgeone.dev,REJECT
 DOMAIN-SUFFIX,tame-yellow-8ck2chxh.edgeone.dev,REJECT
 DOMAIN-SUFFIX,tisworldglobal-mercyglobals.edgeone.dev,REJECT
 DOMAIN-SUFFIX,ediuschina.com,REJECT
